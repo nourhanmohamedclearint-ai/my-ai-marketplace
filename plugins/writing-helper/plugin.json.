@@ -1,0 +1,13 @@
+{
+  "name": "my-ai-marketplace",
+  "owner": {
+    "name": "Your Name"
+  },
+  "plugins": [
+    {
+      "name": "writing-helper",
+      "source": "./plugins/writing-helper",
+      "description": "A writing assistant"
+    }
+  ]
+}

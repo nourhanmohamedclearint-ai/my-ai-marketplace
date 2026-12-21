@@ -1,0 +1,13 @@
+{
+  "name": "my-ai-marketplace",
+  "owner": {
+    "name": "nourhanmohamedclearint-ai"
+  },
+  "plugins": [
+    {
+      "name": "writing-helper",
+      "source": "./plugins/writing-helper",
+      "description": "Improve Arabic and English writing"
+    }
+  ]
+}
